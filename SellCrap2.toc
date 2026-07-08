@@ -1,4 +1,4 @@
-## Interface: 20505
+## Interface: 20505, 20506
 
 ## Title: SellCrap2
 ## Notes: |ccFFc8000Automatically sells Junk/Crap at the trader.
@@ -8,7 +8,9 @@
 ## DefaultState: enabled
 ## X-Curse-Project-ID: 1455619
 ## SavedVariablesPerCharacter: SELLCRAP2VARS
+## OptionalDeps: Titan, LibDataBroker-1.1
 
 optionsSC2.lua
 mainSC2.lua
 bagCrapValueSC2.lua
+titanSC2.lua
